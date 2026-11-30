@@ -20,6 +20,10 @@ Kwerenda wykonana dla osób wymienionych w opublikowanych felietonach „Kroniki
 
 Strona przechowuje w repozytorium **adresy źródłowe i opisy prawne**, a obrazy są pobierane bezpośrednio z publicznych źródeł wskazanych powyżej. Nie kopiuję do repozytorium plików z niepewnym statusem prawnoautorskim.
 
+## Wizerunki wymagające wyjaśnienia praw
+
+- **Ryszard Woźniak** — portret opublikowany na Culture.pl, podpisany „fot. dzięki uprzejmości artysty”. Nie ustalono licencji ani zgody na ponowne wykorzystanie wizerunku w Kronice Stegien; na stronie zamieszczono odsyłacz do źródła, bez kopiowania fotografii.
+
 ## Osoby bez bezpiecznie znalezionego wizerunku
 
 Gotard; Antoni Kondratowicz; Antoni Łapiński; Jan Margueritte; Piotr Sarnowski; Karol Scholtze; Jadwiga Grębecka; Jan Szpakowicz; Romuald Welder.
