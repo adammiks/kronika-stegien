@@ -6,22 +6,23 @@
 **Rok wydania:** 1979.
 **ISBN:** 83-06-00089-7.
 
-**Lokalizacja fragmentu:** numer strony do uzupełnienia. Poniższy fragment został przekazany do materiałów badawczych przez autora Kroniki; przed wykorzystaniem w publikowanym opracowaniu należy zweryfikować zapis z egzemplarzem książki.
+**Lokalizacja fragmentu:** s. 401. Poniższy fragment został przekazany do materiałów badawczych przez autora Kroniki; przed wykorzystaniem w publikowanym opracowaniu należy zweryfikować zapis z egzemplarzem książki.
 
 > SKARPA PUŁAWSKA — to nazwa wielkiego założenia ogrodowego na Mokotowie, pomiędzy ulicą Dolną a Idzikowskiego oraz ulicami Puławską a Jana Sobieskiego i ulicą Stegny. Budowę od początku lat siedemdziesiątych prowadzą zespoły pod kierunkiem Elżbiety Jankowskiej i Katarzyny Janikowskiej. Na terenie tym, na skarpie, znajdują się: stadion „Warszawianki” z halą sportową, zespół basenów kąpielowych, park „Arkadia”, park i pałac Królikarnia, skocznia narciarska przy ulicy Stegny, gdzie uregulowano małe stawki i kanały, buduje się sztuczne lodowisko do szybkiej jazdy na łyżwach.
 
 ## Informacje istotne dla historii Stegien
 
-Fragment wymienia skocznię narciarską przy ulicy Stegny jako jeden z obiektów wchodzących w skład opisywanego założenia Skarpy Puławskiej. Wspomina również o regulacji małych stawów i kanałów oraz o budowie sztucznego lodowiska do szybkiej jazdy na łyżwach.
+Fragment Gajewskiego należy traktować przede wszystkim jako opis koncepcji i zamierzeń zagospodarowania rozległego obszaru Skarpy Puławskiej, a nie jako potwierdzenie, że wszystkie wymienione elementy zostały zrealizowane. Autor wspomina o skoczni narciarskiej, regulacji małych stawów i kanałów oraz o budowie sztucznego lodowiska, ale sam tekst nie pozwala ustalić, które z tych przedsięwzięć wykonano, w jakim zakresie ani kiedy.
 
-Autor podaje, że zagospodarowanie założenia prowadzono od początku lat siedemdziesiątych, a zespołami kierowały Elżbieta Jankowska i Katarzyna Janikowska.
+Wskazówka dotycząca skoczni wymaga ostrożności. Znana mała skocznia narciarska znajdowała się przy ul. Czerniowieckiej na Mokotowie; była to skocznia niezachowana, z punktem konstrukcyjnym K-38 (na 38. metrze). Jej lokalizacja jest dość odległa od ul. Stegny, dlatego nie można bez dodatkowych dowodów utożsamiać jej z obiektem, o którym pisze Gajewski. Zbieżność lub rozbieżność lokalizacji pozostaje zagadnieniem do wyjaśnienia.
+
+Nie ustalono również, o które małe stawy i kanały chodzi w przytoczonym fragmencie. Wzmianka może odnosić się do elementów ówczesnego projektu lub planu zagospodarowania, a nie do wykonanych prac. Gajewski podaje, że prace nad założeniem prowadzono od początku lat siedemdziesiątych pod kierunkiem zespołów Elżbiety Jankowskiej i Katarzyny Janikowskiej; nie przesądza to jednak o realizacji każdego z wymienionych obiektów.
 
 ## Uwagi do dalszej kwerendy
 
-- Ustalić numer strony, na której znajduje się przytoczony fragment.
 - Zweryfikować dokładne brzmienie cytatu z egzemplarzem publikacji, w szczególności interpunkcję i zapis nazwisk.
-- Ustalić lokalizację i historię skoczni narciarskiej przy ulicy Stegny oraz sprawdzić, czy istnieją dokumenty lub fotografie potwierdzające jej realizację i funkcjonowanie.
-- Rozpoznać, które stawy i kanały autor określa jako „małe”, oraz ustalić zakres i datę ich regulacji.
-- Oddzielić informacje o planowanych lub realizowanych wówczas obiektach od danych o ich późniejszym ukończeniu i użytkowaniu.
+- Wyjaśnić, czy określenie „skocznia narciarska przy ulicy Stegny” odnosi się do niezachowanej skoczni przy ul. Czerniowieckiej (K-38), czy do innego, niezidentyfikowanego obiektu.
+- Ustalić, o które stawy i kanały chodzi w tekście, oraz sprawdzić, czy wzmianka dotyczyła wyłącznie planowanej regulacji.
+- Poszukać planów, dokumentacji inwestycyjnej i fotografii, które pozwolą odróżnić projektowane elementy założenia od zrealizowanych obiektów.
 
-**Status:** materiał badawczy do dalszej weryfikacji. Fragment jest źródłem do historii zagospodarowania terenów rekreacyjnych w sąsiedztwie Stegien; sam w sobie nie rozstrzyga szczegółowej chronologii realizacji wymienionych obiektów.
+**Status:** materiał badawczy do dalszej weryfikacji. Fragment jest świadectwem opisywanej w 1979 r. koncepcji zagospodarowania Skarpy Puławskiej, ale sam w sobie nie potwierdza realizacji wymienionych obiektów. Identyfikacja skoczni i lokalizacja stawów oraz kanałów pozostają nieustalone.
