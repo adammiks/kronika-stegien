@@ -20,7 +20,7 @@ Nie ustalono również, o które małe stawy i kanały chodzi w przytoczonym fra
 
 ## Uwagi do dalszej kwerendy
 
-- Zweryfikować dokładne brzmienie cytatu z egzemplarzem publikacji, w szczególności interpunkcję i zapis nazwisk.
+- Zweryfikować dokładne brzmienie cytatu z egzemplarzem publikacji, w szczególności interpunkcję i zapis nazwisk; wyjaśnić rozbieżność między „Katarzyną Janikowską” u Gajewskiego a „Krystyną Janikowską” w „Stolicy” nr 20 z 20 maja 1973 r.
 - Wyjaśnić, czy określenie „skocznia narciarska przy ulicy Stegny” odnosi się do niezachowanej skoczni przy ul. Czerniowieckiej (K-38), czy do innego, niezidentyfikowanego obiektu.
 - Ustalić, o które stawy i kanały chodzi w tekście, oraz sprawdzić, czy wzmianka dotyczyła wyłącznie planowanej regulacji.
 - Poszukać planów, dokumentacji inwestycyjnej i fotografii, które pozwolą odróżnić projektowane elementy założenia od zrealizowanych obiektów.
