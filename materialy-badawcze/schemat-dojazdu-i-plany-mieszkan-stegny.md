@@ -7,7 +7,7 @@ W repozytorium znajdują się dwa skany przekazane do Kroniki:
 1. **„Schemat dojazdu na Stegny”** — plik `Schemat dojazdu na Stegny.jpg`.
 2. **„Plan mieszkań na Stegnach”** — plik `Plan mieszkań na Stegnach.jpg`.
 
-Na udostępnionych reprodukcjach nie widać pełnej informacji bibliograficznej: autora, tytułu publikacji, daty wydania ani numeru strony. Nie należy więc przypisywać rysunków konkretnej publikacji, projektantowi ani dacie bez odnalezienia strony tytułowej lub sąsiednich stron.
+Autorką artykułu, do którego wykonano te ilustracje, jest Zofia Cydzikowa. Na podstawie dotychczasowych danych nie ustalono jeszcze tytułu publikacji, daty wydania ani numeru strony. Nie należy utożsamiać autorstwa artykułu z autorstwem samych rysunków — autorzy opracowań graficznych nie zostali ustaleni.
 
 ## 1. Schemat dojazdu na Stegny
 
