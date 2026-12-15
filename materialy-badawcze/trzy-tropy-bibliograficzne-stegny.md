@@ -1,6 +1,6 @@
 # Trzy tropy bibliograficzne dotyczące Stegien
 
-Notatka robocza do dalszej kwerendy. Zapisuje trzy odnalezione opracowania, które mogą być przydatne w badaniach nad historią, architekturą i przekształceniami Stegien. Nie wszystkie są poświęcone temu osiedlu; należy rozróżniać bezpośrednie opracowania Stegien od prac, w których pojawiają się one jedynie jako przykład.
+Notatka robocza do dalszej kwerendy. Zapisuje trzy opracowania przydatne w badaniach nad historią, architekturą i przekształceniami Stegien. Należy rozróżniać prace bezpośrednio dotyczące osiedla od materiałów porównawczych i opracowań o działalności spółdzielni.
 
 ## 1. Karina Kucharska – rozprawa doktorska (2023)
 
@@ -10,34 +10,56 @@ Notatka robocza do dalszej kwerendy. Zapisuje trzy odnalezione opracowania, któ
 
 **Dostęp:** [Pełna rozprawa doktorska (PDF)](https://www.bip.pw.edu.pl/content/download/64769/597275/file/rozprawa_doktorska_KUCHARSKA_K.pdf)
 
-**Znaczenie dla badań:** praca dotyczy warszawskich osiedli wielkopłytowych i ich możliwych przekształceń. Stegny mogą być przydatnym punktem odniesienia, ale rozprawa nie jest monografią Stegien; w dostępnych ustaleniach jako główne studium wskazywany jest Natolin. Przed wykorzystaniem konkretnych informacji o Stegnach należy sprawdzić treść rozprawy i ustalić, czy oraz w jakim zakresie osiedle zostało w niej omówione.
+**Znaczenie dla badań:** praca ma charakter porównawczy i dotyczy warszawskich osiedli wielkopłytowych oraz możliwości zwiększania intensywności ich zabudowy. W przeprowadzonej kwerendzie nie odnaleziono wzmianek o Stegnach; głównym studium przypadku jest Natolin. Nie należy traktować jej jako źródła ustaleń o historii, konstrukcji ani przekształceniach Stegien. Może służyć jako kontekst porównawczy.
 
-## 2. Zofia Piotrowska – rozprawa doktorska (2026), trop pośredni
+## 2. Zofia Piotrowska – rozprawa doktorska (2026), MSM „Energetyka” i Stegny
 
 **Tytuł:** „Grunty warszawskich spółdzielni mieszkaniowych zasobem do rozwoju mieszkalnictwa społecznego”.
 
 **Uczelnia:** Politechnika Warszawska, 2026.
 
-**Dostęp do materiału odnalezionego w kwerendzie:** [Recenzja rozprawy (PDF)](https://www.bip.pw.edu.pl/content/download/82488/773136/file/recenzja_dr_hab_M_Janowskiego-PIOTROWSKA_Z.pdf)
+**Dostęp:** [Pełna rozprawa doktorska (PDF)](https://www.bip.pw.edu.pl/pwbip/content/download/82483/773116/file/rozprawa%20doktorska_grunty%20spoldzielni_zpiotrowska.pdf)
 
-**Znaczenie dla badań:** w recenzji pojawia się odniesienie do Stegien Południowych, m.in. fotografia fontanny na osiedlu wykorzystana jako przykład działalności inwestycyjnej spółdzielni. To nie jest praca poświęcona historii Stegien. Na obecnym etapie mamy wskazanie w recenzji, a nie zweryfikowaną analizę całej rozprawy pod kątem materiału dotyczącego osiedla. Warto dotrzeć do pełnego tekstu i sprawdzić, czy zawiera dodatkowe informacje o MSM „Energetyka” lub Stegnach.
+Materiały uzupełniające:
+- [Streszczenie rozprawy (PDF)](https://www.bip.pw.edu.pl/content/download/82484/773120/file/streszczenie_rozprawy_PL-PIOTROWSKA_Z.pdf)
+- [Recenzja prof. Barbary Gronostajskiej (PDF)](https://www.bip.pw.edu.pl/content/download/82486/773128/file/recenzja_prof_B_Gronostajskiej-PIOTROWSKA_Z.pdf)
+- [Recenzja dr. hab. Macieja Janowskiego (PDF)](https://www.bip.pw.edu.pl/content/download/82488/773136/file/recenzja_dr_hab_M_Janowskiego-PIOTROWSKA_Z.pdf)
+- [Recenzja dr. hab. Patrycji Haupt (PDF)](https://www.bip.pw.edu.pl/content/download/82487/773132/file/recenzja_dr_hab_P_Haupt-PIOTROWSKA_Z.pdf)
 
-## 3. Marlena Happach – praca dyplomowa (2002)
+**Ustalenia istotne dla Stegien:**
 
-**Temat:** modernizacja osiedla Stegny.
+- Na s. 143–145, w części poświęconej Międzyzakładowej Spółdzielni Mieszkaniowej „Energetyka”, przedstawiono metryczkę spółdzielni oraz relację jej przedstawicieli dotyczącą gospodarki gruntami, inwestycji i planów rozwojowych.
+- W relacji odnotowano, że dwie inwestycje mieszkaniowe – jedna na Sadybie, druga na Stegnach – znajdowały się w fazie projektowej w czasie przeprowadzania wywiadu.
+- Według rozmówców impulsem do przygotowania inwestycji był wzrost opłat za użytkowanie wieczyste po zmianie przeznaczenia gruntów w planach miejscowych. Na działkach przeznaczonych pod inwestycje znajdowały się pawilony oceniane przez spółdzielnię jako będące w złym stanie technicznym. Planowano realizację inwestycji w modelu deweloperskim.
+- W recenzji dr. hab. Macieja Janowskiego zwrócono uwagę na przykład fontanny na Stegnach Południe, wykorzystany w rozprawie jako ilustracja działalności inwestycyjnej spółdzielni. Sama obecność fotografii nie przesądza o tym, że praca zawiera historię fontanny.
+- MSM „Energetyka” jest jednym z trzech studiów przypadku w analizie spółdzielni. Rozdział 7 obejmuje m.in. wywiady z przedstawicielami tej spółdzielni.
 
-**Rok:** 2002.
+**Trop lokalizacyjny do sprawdzenia – pawilon przy ul. Nicejskiej 2B:**
 
-**Trop bibliograficzny:** praca została wspomniana przez Marlenę Happach w rozmowie opublikowanej w materiałach Narodowego Instytutu Dziedzictwa.
+Istnieje informacja, że w jednym z numerów czasopisma „M-6” zapowiadano rozbiórkę pawilonu przy ul. Nicejskiej 2B i zastąpienie go budynkiem mieszkalnym. Numer i rok wydania „M-6” nie zostały dotąd ustalone, a artykułu nie odnaleziono. Możliwe, że jest to pawilon i działka związane z inwestycją na Stegnach wspomnianą w rozprawie Piotrowskiej, ale **tożsamość tej lokalizacji nie jest potwierdzona**. Nie należy jeszcze utożsamiać obu informacji.
 
-**Dostęp do wzmianki:** [Materiały Narodowego Instytutu Dziedzictwa – rozmowa z Marleną Happach](https://nid.pl/)
+W kwerendzie internetowej odnaleziono także wykaz MSM „Energetyka”, w którym występuje „Nicejska 2 pawilon”, oraz dane ewidencyjne odnoszące się do budynku handlowo-usługowego przy Nicejskiej 2. Nie potwierdzają one jednak planu rozbiórki ani budowy domu mieszkalnego.
 
-**Znaczenie dla badań:** spośród trzech pozycji ta wydaje się najbardziej bezpośrednio związana ze Stegnami, ale na razie nie mamy pełnego opisu bibliograficznego ani potwierdzonego dostępu do samej pracy. Należy ustalić jej dokładny tytuł, rodzaj (praca dyplomowa), uczelnię, promotora, zakres opracowania i miejsce przechowywania egzemplarza. Nie należy jeszcze cytować jej jako dostępnej, zweryfikowanej publikacji.
+**Dalsze czynności:** odnaleźć właściwy numer „M-6”; ustalić numer działki i dokładny adres pawilonu; sprawdzić miejscowy plan, dokumentację postępowań administracyjnych i materiały inwestycyjne MSM „Energetyka”. Dopiero potem można rozstrzygnąć, czy pawilon Nicejska 2B jest obiektem opisanym w wywiadzie do rozprawy.
+
+## 3. Marlena Happach – praca dyplomowa „Koncepcja przekształceń osiedla Stegny”
+
+**Temat:** koncepcja modernizacji i przekształceń osiedla Stegny.
+
+**Uczelnia:** Wydział Architektury Politechniki Warszawskiej; kierownik pracy: dr Krzysztof Domaradzki.
+
+**Datowanie:** w dostępnych publikacjach występuje rozbieżność. W artykule Marleny Happach „Apel z mrówkowca” podano rok 2004, natomiast w materiale Narodowego Instytutu Dziedzictwa – 2002. Do czasu sprawdzenia oryginału należy określać ją jako pracę dyplomową z początku lat 2000., z odnotowaniem rozbieżności dat.
+
+**Dostęp do omówienia:** [Marlena Happach, „Apel z mrówkowca”, Kultura Enter](https://kulturaenter.pl/article/apel-z-mrowkowca/)
+
+**Dodatkowa informacja:** [Biogram Marleny Happach, Narodowy Instytut Dziedzictwa](https://nid.pl/2024/06/10/marlena-happach-zostala-powolana-na-p-o-dyrektora-nid/)
+
+**Znaczenie dla badań:** to najbardziej bezpośrednie z wymienionych opracowań dotyczących Stegien. Autorka omawia pierwotną kompozycję osiedla, zielony pierścień, niezrealizowany centralny ośrodek usługowy, wyniki ankiet mieszkańców i własne propozycje przekształceń. Artykuł prasowy nie zastępuje jednak pełnej pracy dyplomowej; należy odnaleźć jej egzemplarz i zweryfikować szczegóły.
 
 ## Wnioski i dalsze czynności
 
-- **Kucharska (2023):** sprawdzić w PDF występowanie haseł „Stegny”, „Mokotów” i „Energetyka”; zanotować strony i kontekst ewentualnych odniesień.
-- **Piotrowska (2026):** ustalić dostęp do pełnej rozprawy i sprawdzić, czy Stegny Południowe występują poza przykładem fotograficznym w recenzji.
-- **Happach (2002):** odnaleźć dokładny opis bibliograficzny i egzemplarz pracy w katalogu uczelni, bibliotece lub archiwum.
+- **Kucharska (2023):** materiał porównawczy; w sprawdzonej rozprawie nie odnaleziono wzmianek o Stegnach.
+- **Piotrowska (2026):** ważne źródło do współczesnej działalności MSM „Energetyka”. Szczególnie istotne są s. 143–145, wzmianka o planowanej inwestycji na Stegnach i trop pawilonu przy Nicejskiej 2B. Trzeba odnaleźć artykuł w „M-6” i potwierdzić lokalizację.
+- **Happach (początek lat 2000.):** najważniejszy bezpośredni trop do historii projektu i koncepcji przekształceń Stegien; trzeba zdobyć pełny egzemplarz pracy i wyjaśnić rozbieżność dat 2002/2004.
 
-**Zastrzeżenie:** te trzy pozycje są tropami do kwerendy, a nie trzema potwierdzonymi źródłami historii Stegien. Nie należy na ich podstawie formułować wniosków o autorach projektu, datach budowy ani technologii Stegien-Rożka bez sprawdzenia treści i zakresu każdej pracy.
+**Zastrzeżenie:** są to opracowania o różnym zakresie i stopniu bezpośredniego związku ze Stegnami. Wzmianki o planach inwestycyjnych, fotografie i relacje rozmówców należy odróżniać od potwierdzonych realizacji. Nie należy na ich podstawie przesądzać o dacie, zakresie ani autorach niezrealizowanej inwestycji przy Nicejskiej 2B.
