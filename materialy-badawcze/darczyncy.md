@@ -12,3 +12,4 @@ Wykaz osób, które przekazały informacje, materiały lub pomoc badawczą wykor
 - **Marta Bator** — Biblioteka Akademii Zamojskiej. Kontakt: [marta.bator@akademiazamojska.edu.pl](mailto:marta.bator@akademiazamojska.edu.pl); adres: Sienkiewicza 22 A, 22-400 Zamość.
 - **Monika Gałązka** — inspektor w Urzędzie m.st. Warszawy, Biurze Geodezji i Katastru (BG), Wydziale Ewidencji Nazw i Adresów; wskazała źródło aktu prawnego nadającego nazwę ulicy Karczocha: uchwałę nr 16 Rady Narodowej m.st. Warszawy z 5 maja 1960 r.
 - **Wioletta Guzek** — przeprowadziła kwerendę w sprawie bibliobusu.
+- **Anna Baraniecka** — przekazała wspomnienia dotyczące prof. Cezarego Ambroziaka i Krzysztofa Vargi.
