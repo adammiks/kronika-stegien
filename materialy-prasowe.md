@@ -10,6 +10,6 @@ Sekcja: **„Nasze wizyty”**.
 
 > Tylko tyle o Stegnach I znowu zmiana Wilanów Wysoki, Stegny, Sadyba  
 > Osiedla widma. Bez zieleni infrastruktury, bez duszy.  
-> Wreszcie przeds.^nek Ursynowa - domki jednorodzinne z wielkiej płyty. Smutny i groteskowy dziś widok.
+> Wreszcie przedsionek Ursynowa - domki jednorodzinne z wielkiej płyty. Smutny i groteskowy dziś widok.
 
-**Uwaga redakcyjna:** zapis fragmentu zachowano w brzmieniu przekazanym z odczytu. Forma „przeds.^nek” wymaga sprawdzenia z oryginalnym skanem; nie została po cichu poprawiona.
+**Uwaga redakcyjna:** zapis fragmentu zachowano w brzmieniu przekazanym z odczytu. Zapis „przedsionek” został doprecyzowany na podstawie wyjaśnienia użytkownika.
