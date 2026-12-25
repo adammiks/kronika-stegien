@@ -10,14 +10,14 @@ Notatka porządkuje dotychczasowe ustalenia dotyczące miejsc zabawy dzieci na S
 - W latach 90. piaskownice mogły nadal funkcjonować, ale możliwe jest również, że część z nich zasypywano lub likwidowano. Nie ma obecnie podstaw, by określić skalę takiego procesu na Stegnach.
 - Materiał „TuStolica”, przywołany w rozmowie, mówi o odnowieniu tylko niektórych piaskownic. To ważne zastrzeżenie: nie należy przedstawiać przemian jako jednorazowej likwidacji wszystkich piaskownic. Część mogła być odnawiana, podczas gdy inne przestawały istnieć lub pełnić swoją funkcję. Pełny adres i metryczkę tego materiału trzeba uzupełnić przed wykorzystaniem go jako przypisu.
 - Zwrócono uwagę na powstanie placu zabaw dla dzieci na początku lat dwutysięcznych. Dokładna data, lokalizacja, zakres urządzeń i dokument potwierdzający tę informację wymagają ustalenia.
-- W przywołanej wcześniej dyskusji internetowej z 2004 r. mieszkaniec Stegien Południe opisywał ogrodzony plac zabaw z piaskownicą oraz dwie kolejne piaskownice przy osiedlowych alejkach. Jest to późniejsza relacja o stanie przestrzeni, nie dowód na datę powstania tych konkretnych piaskownic. Dokładny adres dyskusji należy odzyskać i dopisać.
+- W przywołanych wcześniej relacjach internetowych z 2004 r. pojawiają się informacje o placu zabaw i piaskownicach na Stegnach Południe oraz Północ. W jednej z opisanych wypowiedzi wymieniono ogrodzony plac zabaw z piaskownicą oraz dwie kolejne piaskownice przy osiedlowych alejkach. Są to późniejsze relacje o stanie przestrzeni, nie dowód na datę powstania tych konkretnych urządzeń. Dokładne adresy dyskusji i przyporządkowanie poszczególnych opisów do części osiedla należy odzyskać i dopisać.
 
 ## Robocza chronologia
 
 1. **Lata 80.** — piaskownice prawdopodobnie należą już do wyposażenia przestrzeni między blokami. To ustalenie oparte na wspomnieniu; liczba i lokalizacje pozostają nieznane.
 2. **Lata 90.** — możliwe współistnienie piaskownic utrzymywanych lub odnawianych z takimi, które zasypywano albo likwidowano. Nie potwierdzono, które miejsca na Stegnach objęły te zmiany.
 3. **Początek lat 2000.** — według przekazanej informacji powstaje plac zabaw dla dzieci. Może to być kolejny etap organizowania przestrzeni rekreacyjnej, ale nie ma podstaw, by zakładać, że zastąpił wszystkie wcześniejsze piaskownice.
-4. **2004 r.** — późniejsza relacja internetowa wymienia plac zabaw z piaskownicą oraz dwie piaskownice przy alejkach na Stegnach Południe; wymaga odzyskania dokładnego źródła.
+4. **2004 r.** — relacje internetowe dotyczące Stegien Południe i Północ wspominają o placu zabaw i piaskownicach. Jedna z wypowiedzi wymienia ogrodzony plac zabaw z piaskownicą oraz dwie kolejne piaskownice przy alejkach. Dokładne źródła i lokalizacje wymagają ponownego ustalenia.
 
 ## Wskazówki interpretacyjne
 
